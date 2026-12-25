@@ -1,5 +1,5 @@
 // Change VERSION whenever any file changes, so phones pick up the new game.
-const VERSION = 'mashtruesi-4';
+const VERSION = 'mashtruesi-5';
 const FILES = [
   './', 'index.html', 'style.css', 'ui.js', 'game.js', 'words.js', 'manifest.webmanifest',
   'fonts/archivo-wide.woff2', 'fonts/archivo-text.woff2', 'icon-180.png', 'icon-192.png', 'icon-512.png',

@@ -50,6 +50,54 @@ Sallatë
 Sushi
 Kokoshka
 Turshi
+Bukë
+Qumësht
+Gjalpë
+Sheqer
+Kripë
+Piper
+Vaj
+Miell
+Oriz
+Domate
+Kastravec
+Qepë
+Hudhër
+Patate
+Karotë
+Spec djegës
+Misër
+Fasule
+Portokall
+Dardhë
+Pjeshkë
+Qershi
+Pjepër
+Ananas
+Kivi
+Avokado
+Arra
+Kikirikë
+Biskota
+Tortë
+Krofne
+Kroasan
+Sanduiç
+Tost
+Hot dog
+Lazanja
+Shpageta
+Biftek
+Sallam
+Majonezë
+Keçap
+Çaj
+Lëng portokalli
+Ujë mineral
+Red Bull
+Llokum
+Çamçakëz
+Omletë
 Pastërma | Mish i kripur dhe i tharë, që ruhet për shumë kohë. | Gjyshi e priste pastërmanë hollë-hollë.
 `) },
   { id: 'kafshe', name: 'Animals', group: 'Family', on: true, words: list(`
@@ -98,6 +146,52 @@ Kangur
 Dinosaur
 Mi
 Deve
+Qengj
+Viç
+Dem
+Patë
+Zog
+Sorrë
+Kanarinë
+Flamingo
+Struc
+Pallua
+Lakuriq nate
+Ketër
+Hamster
+Derr i egër
+Ari polar
+Koala
+Gorillë
+Leopard
+Gepard
+Hienë
+Rinoqeront
+Hipopotam
+Dre
+Fokë
+Kandil deti
+Yll deti
+Gaforre
+Karkalec deti
+Kërmill
+Krimb
+Mizë
+Kacabu
+Akrep
+Karkalec
+Pleshtë
+Hardhucë
+Kobër
+Piton
+Anakondë
+Piranjë
+Somon
+Troftë
+Mushkë
+Husky
+Pitbull
+Qen sharri
 Kameleon | Zvarranik që ndërron ngjyrën e lëkurës. | Kameleoni u bë i gjelbër mbi gjethe.
 `) },
   { id: 'shtepi', name: 'Home', group: 'Family', on: true, words: list(`
@@ -144,6 +238,53 @@ Kondicioner
 Laptop
 Wi-Fi
 Ashensor
+Kuzhinë
+Banjë
+Dhomë gjumi
+Garazh
+Oborr
+Çati
+Mur
+Dysheme
+Kopsht
+Pishinë
+Letër higjienike
+Pastë dhëmbësh
+Shampo
+Krehër
+Tharëse flokësh
+Enëlarëse
+Mikrovalë
+Blender
+Toster
+Filxhan
+Pjatë
+Shishe
+Fshesë elektrike
+Hekur për rroba
+Varëse rrobash
+Kosh plehrash
+Prizë
+Bateri
+Çekiç
+Kaçavidë
+Gozhdë
+Gërshërë
+Gjilpërë
+Libër
+Laps
+Lodër
+Vazo
+Zile
+Telefon
+Tablet
+PlayStation
+Kompjuter
+Printer
+Kamerë sigurie
+Jorgan
+Çarçaf
+Dyshek
 Xhezve | Enë e vogël me bisht, ku bëhet kafeja turke. | Vëre xhezven në zjarr, erdhën mysafirët.
 Sofër | Tryezë e ulët dhe e rrumbullakët, ku hahet ulur përtokë. | E gjithë familja u mblodh rreth sofrës.
 Djep | Shtrat i vogël për foshnja, që tundet. | Nëna tundte djepin dhe këndonte.
@@ -195,6 +336,56 @@ Kafene
 Pompë benzine
 Hotel
 Muze
+Podujevë
+Vushtrri
+Suharekë
+Rahovec
+Tetovë
+Strugë
+Elbasan
+Fier
+Pogradec
+Kukës
+Krujë
+Dhërmi
+Himarë
+Velipojë
+Shëngjin
+Bjeshkët e Nemuna
+Gërmia
+Sheshi Skënderbej
+Newborn
+Itali
+Turqi
+Greqi
+Francë
+Spanjë
+Angli
+Amerikë
+Kinë
+Japoni
+Brazil
+Austri
+Vjenë
+Berlin
+Milano
+Las Vegas
+Hollivud
+Kulla Eiffel
+Restorant
+Supermarket
+Farmaci
+Bankë
+Postë
+Park
+Kopsht zoologjik
+Stacion treni
+Stacion autobusi
+Autostradë
+Tunel
+Urë
+Varreza
+IKEA
 Kullë | Shtëpi e lartë prej guri me dritare të vogla, si në veri. | Burrat u mblodhën në kullën e vjetër.
 `) },
   { id: 'profesione', name: 'Jobs', group: 'Family', on: true, words: list(`
@@ -241,6 +432,54 @@ President
 Magjistar
 Influencer
 Modele
+Drejtor
+Sekretare
+Kontabilist
+Bankier
+Shitës
+Kasier
+Pastrues
+Bodyguard
+Detektiv
+Gjeneral
+Kapiten anijeje
+Stjuardesë
+Saldator
+Bojaxhi
+Kopshtar
+Gjahtar
+Minator
+Profesor
+Student
+Edukatore
+Psikolog
+Trajner fitnesi
+Floktar
+Make-up artist
+Dizajner
+YouTuber
+Gamer
+Balerinë
+Klloun
+Komedian
+Muzikant
+Hoxhë
+Prift
+Papë
+Mbret
+Mbretëreshë
+Kryeministër
+Ministër
+Ambasador
+Shkencëtar
+Inxhinier
+Hajdut
+Haker
+Pirat
+Agjent imobiliar
+Recepsionist
+Kurier
+Vullnetar
 Noter | Person që vërteton me ligj dokumente dhe kontrata. | Shtëpinë e blemë dhe firmosëm te noteri.
 Kirurg | Mjek që bën operacione. | Kirurgu e operoi në zemër.
 `) },
@@ -287,6 +526,55 @@ Kapiten
 Messi
 Ronaldo
 Majlinda Kelmendi
+Barcelona
+Real Madrid
+Manchester United
+Juventus
+Bayern
+Neymar
+Mbappé
+Haaland
+Maradona
+Zidane
+Ibrahimović
+Granit Xhaka
+Xherdan Shaqiri
+Vedat Muriqi
+Armando Broja
+Distria Krasniqi
+Michael Jordan
+LeBron James
+NBA
+Mike Tyson
+Muhamed Ali
+Usain Bolt
+Federer
+Gol
+Autogol
+Dribling
+Korner
+Kupë
+Fanellë
+Top
+Bilbil
+Push-up
+Pesha
+Surf
+Snowboard
+Skateboard
+Patina
+Biçikletë
+Bungee jumping
+Hokej
+Bejsboll
+Rugby
+Badminton
+Kikboks
+Sumo
+Kalërim
+Garë makinash
+FIFA
+Bast sportiv
 Ofsajd | Kur sulmuesi është më afër portës se mbrojtësit, në çastin që i jepet topi. | Goli u anulua sepse ishte ofsajd.
 Doping | Përdorimi i lëndëve të ndaluara për të fituar në sport. | E përjashtuan nga gara për doping.
 Alpinizëm | Ngjitja në male të larta me pajisje të posaçme. | Alpinizmi kërkon forcë dhe durim.
@@ -328,6 +616,52 @@ Flamur
 Skënderbeu
 Pavarësia
 Nënë Tereza
+Re
+Stuhi
+Tornado
+Vapë
+Akull
+Dimër
+Pranverë
+Vjeshtë
+Lindja e diellit
+Perëndimi i diellit
+Rërë
+Valë
+Oqean
+Kodër
+Shkëmb
+Fushë
+Gjethe
+Trëndafil
+Luledielli
+Pemë
+Kaktus
+Kërpudhë
+Zjarr
+Tym
+Pluhur
+Planet
+Galaktikë
+Meteor
+Jashtëtokësor
+Tupan
+Mysafir
+Kurban
+Synet
+Ditëlindje
+Varrim
+Babadimri
+Pashkë
+Halloween
+Dita e Flamurit
+Diasporë
+Shqiponja me duar
+Vallja e Rugovës
+Fall në filxhan
+Syri i keq
+Bakshish
+Xhiro në qytet
 Çifteli | Vegël muzikore popullore me dy tela. | Në dasmë i ranë çiftelisë deri vonë.
 Xhubletë | Veshje e lashtë grash nga veriu, në formë kambane. | Xhubleta ruhet si pasuri kulturore.
 Fustanellë | Fund i bardhë me shumë pala, pjesë e veshjes popullore të burrave. | Valltarët dolën me fustanella të bardha.
@@ -335,6 +669,8 @@ Besë | Fjala e dhënë, që mbahet me çdo kusht. | Ai dha besën dhe nuk e the
 Kanun | Ligjet e vjetra zakonore të malësisë. | Në kanun, mysafiri është i shenjtë.
 Eklips | Kur Hëna zë Diellin, ose kur Hëna hyn në hijen e Tokës. | Gjatë eklipsit u errësua në mes të ditës.
 Ortek | Masë e madhe bore që shkëputet dhe rrëzohet nga mali. | Orteku bllokoi rrugën e fshatit.
+Odë | Dhoma ku burrat prisnin mysafirët dhe bisedonin. | Gjyshi tregonte histori në odë.
+Pajë | Gjërat që nusja merr me vete kur martohet. | Nëna ia përgatiti pajën me vite.
 `) },
   { id: 'nata', name: 'Nightlife & love', group: 'Friends', on: false, words: list(`
 Takimi i parë
@@ -378,9 +714,54 @@ Hangover
 Afterparty
 Dashuri me shikim të parë
 Lidhje në distancë
+Crush
+Like
+Story
+DM
+Screenshot
+Seen
+Unfollow
+Profil fals
+Dashnore
+Buqetë me lule
+Përqafim
+Propozim
+Martesë
+Byzylyk
+Darkë romantike
+Viski
+Vodka
+Xhin
+Shampanjë
+Aperol Spritz
+Mojito
+Jägermeister
+I dehur
+Festë shtëpie
+Festë në plazh
+Sunny Hill Festival
+Radhë te dera
+Listë VIP
+Separe
+Faturë
+Kërcim
+Minifund
+Buzëkuq
+Fjalëkalim
+Grindje
+Pajtim
+Sekret
+Gënjeshtër
+Truth or Dare
+Vjehërr
+Kunatë
+Ish-i i shoqes
 Afrodiziak | Ushqim ose pije që besohet se ndez dëshirën. | Thonë se gocat e detit janë afrodiziak.
 Ghosting | Kur dikush papritur nuk të shkruan më, pa asnjë shpjegim. | Dolëm tri herë, pastaj më bëri ghosting.
 Red flag | Shenjë paralajmëruese se dikush nuk është për ty. | Nëse ta kontrollon telefonin, është red flag.
+Friend zone | Kur ti do dashuri, por tjetri të sheh vetëm si shok ose shoqe. | I bleu lule çdo javë, por mbeti në friend zone.
+Situationship | Më shumë se miqësi, por askush nuk e quan lidhje. | Gjashtë muaj bashkë dhe ende situationship.
+Catfish | Dikush që në internet hiqet si person tjetër. | Fotot ishin të një modeleje: ishte catfish.
 `) },
   { id: 'filma', name: 'Movies & music', group: 'Friends', on: false, words: list(`
 Titanik
@@ -425,6 +806,56 @@ Telenovelë
 Komedi
 Film vizatimor
 Oskar
+Avengers
+Superman
+Iron Man
+Hulk
+Star Wars
+Matrix
+The Godfather
+Scarface
+Rocky
+Terminator
+Jurassic Park
+King Kong
+Home Alone
+Lion King
+Toy Story
+Minions
+SpongeBob
+Mickey Mouse
+Pokémon
+Peaky Blinders
+Breaking Bad
+Friends
+Prison Break
+Wednesday
+Kurtlar Vadisi
+Stupcat
+Michael Jackson
+Eminem
+Drake
+Rihanna
+Beyoncé
+Shakira
+Taylor Swift
+Justin Bieber
+Adele
+Ed Sheeran
+Ledri Vula
+Dhurata Dora
+Elvana Gjata
+Adelina Ismajli
+Sabri Fejzullahu
+Dafina Zeqiri
+Mozzik
+MC Kresha
+Yll Limani
+Trailer
+Autograf
+Instagram
+Snapchat
+Saksofon
 Skenar | Teksti i filmit, me bisedat dhe veprimet e personazheve. | Aktorët e mësuan skenarin përmendësh.
 Kaskador | Person që bën skenat e rrezikshme në vend të aktorit. | Nga ballkoni u hodh kaskadori, jo aktori.
 Refren | Pjesa e këngës që përsëritet. | Refrenin e dinte e gjithë salla.
@@ -475,5 +906,54 @@ Placebo | Ilaç pa asnjë lëndë shëruese, që ndihmon sepse beson tek ai. | H
 Karma | Besimi se e mira dhe e keqja që bën të kthehen. | E mashtroi shokun, pastaj e mashtruan atë: karma.
 Tabu | Temë për të cilën njerëzit nuk guxojnë të flasin. | Në familjen tonë paraja ishte temë tabu.
 Stereotip | Mendim i gatshëm dhe i thjeshtuar për një grup njerëzish. | “Të gjithë gjermanët janë të saktë” është stereotip.
+Ego | Mendimi i tepërt se sa i rëndësishëm je. | Nuk kërkoi falje, nuk ia lejoi egoja.
+Kaos | Rrëmujë e madhe, ku asgjë nuk ka rend. | Kur iku drita, në festë u bë kaos.
+Paranojë | Frikë pa arsye se të tjerët duan të të bëjnë keq. | Kontrollon derën dhjetë herë, nga paranoja.
+Obsesion | Kur nuk e heq dot nga mendja një gjë ose një person. | Futbolli për të është obsesion.
+Traumë | Plagë në shpirt ose në trup nga një ngjarje e rëndë. | Aksidenti i la një traumë të madhe.
+Adrenalinë | Lënda që trupi lëshon në rrezik dhe të bën më të fortë. | Kur u hodh me parashutë, e mbushi adrenalina.
+Instinkt | Diçka që e bën pa menduar dhe pa e mësuar. | Nëna e mbrojti fëmijën me instinkt.
+Refleks | Lëvizje e shpejtë e trupit, pa e menduar. | Portieri e ndali topin me një refleks të mirë.
+Impuls | Dëshirë e çastit që të shtyn të veprosh pa menduar. | E bleu veturën nga një impuls.
+Bojkot | Kur refuzon të blesh ose të marrësh pjesë, në shenjë proteste. | Studentët bënë bojkot të mësimit.
+Embargo | Ndalim i tregtisë me një shtet. | Nga embargoja nuk hynte asnjë mall.
+Korrupsion | Kur dikush me pushtet merr para për të bërë padrejtësi. | Ministri u arrestua për korrupsion.
+Skandal | Ngjarje e turpshme që e merr vesh gjithë bota. | Fotot u bënë skandal brenda natës.
+Demagogji | Premtime të bukura e të rreme për të fituar popullin. | Fjalimi para zgjedhjeve ishte demagogji.
+Diktaturë | Kur një njeri i vetëm sundon dhe askush s'guxon të flasë. | Në diktaturë, fjala e lirë dënohej.
+Referendum | Votim ku populli vendos vetë me po ose jo. | Pavarësinë e vendosën me referendum.
+Koalicion | Kur disa parti bashkohen për të qeverisur. | Asnjëra s'fitoi vetë, prandaj bënë koalicion.
+Veto | E drejta për ta ndaluar një vendim me një “jo” të vetme. | Mami vuri veto: nuk ka qen në shtëpi.
+Amnisti | Falje e dënimit nga shteti. | Me amnisti dolën nga burgu qindra veta.
+Azil | Mbrojtje që një shtet i jep dikujt që ikën nga vendi i vet. | Familja kërkoi azil në Gjermani.
+Integritet | Kur mbetesh i ndershëm edhe kur askush nuk të sheh. | Ktheu portofolin me para: ka integritet.
+Reputacion | Çfarë mendojnë njerëzit për ty. | Një gënjeshtër ia prishi reputacionin.
+Privilegj | E drejtë e veçantë që nuk e kanë të gjithë. | Të kesh kohë të lirë është privilegj.
+Diskriminim | Kur dikë e trajtojnë më keq për shkak se kush është. | S'e morën në punë nga mosha: diskriminim.
+Tolerancë | Kur i pranon të tjerët, edhe kur janë ndryshe nga ti. | Fqinjët jetojnë me tolerancë.
+Solidaritet | Kur njerëzit bashkohen për të ndihmuar njëri-tjetrin. | Pas tërmetit u pa solidaritet i madh.
+Konsensus | Kur të gjithë bien dakord. | Për pushimet nuk arritëm konsensus.
+Kontrast | Dallim i fortë mes dy gjërave. | E zeza dhe e bardha bëjnë kontrast.
+Simetri | Kur dy anët janë krejt njësoj. | Krahët e fluturës kanë simetri.
+Absurd | Diçka pa asnjë logjikë. | Të paguash për ajër është absurde.
+Banal | Shumë i zakonshëm dhe pa vlerë. | Filmi kishte një fund banal.
+Autentik | I vërtetë, jo kopje. | Kjo është pica autentike nga Napoli.
+Abstrakt | Diçka që nuk e prek ose nuk e sheh qartë, vetëm e mendon. | Pikturë abstrakte: askush s'e di çfarë është.
+Hipotezë | Supozim që duhet provuar. | Kjo është vetëm një hipotezë, jo provë.
+Improvizim | Kur bën diçka në çast, pa u përgatitur. | E harroi fjalimin dhe bëri improvizim.
+Kamuflazh | Mënyrë për t'u fshehur duke u bërë si vendi përreth. | Ushtari nuk dukej nga kamuflazhi.
+Mirazh | Pamje e rreme në nxehtësi, si ujë në shkretëtirë. | Menduan se panë liqen, por ishte mirazh.
+Fenomen | Diçka e rrallë ose e veçantë që i habit njerëzit. | Ky lojtar është fenomen.
+Algoritëm | Hapat që ndjek kompjuteri për të vendosur diçka. | Algoritmi i TikTok-ut e di çfarë më pëlqen.
+Karantinë | Mbyllje e të sëmurëve që të mos përhapet sëmundja. | Në vitin 2020 ishim të gjithë në karantinë.
+Imunitet | Mbrojtja e trupit nga sëmundjet. | Limoni e forcon imunitetin, thotë gjyshja.
+Epidemi | Kur një sëmundje përhapet shpejt te shumë njerëz. | Shkollat u mbyllën nga epidemia e gripit.
+Hipotekë | Kur e lë shtëpinë si garanci për një kredi. | Banka mori shtëpinë që ishte në hipotekë.
+Falimentim | Kur një firmë mbetet pa para dhe mbyllet. | Dyqani shkoi në falimentim.
+Retorikë | Arti i të folurit bukur për t'i bindur njerëzit. | Avokati fitoi me retorikë, jo me prova.
+Konspiracion | Plan i fshehtë i disa njerëzve kundër dikujt. | Ai beson se çdo gjë është konspiracion.
+Déjà vu | Ndjenja se këtë çast e ke jetuar më parë. | Hyra në atë shtëpi dhe pata déjà vu.
+Spontan | Që ndodh vetë, pa plan. | Udhëtimi ishte krejt spontan.
+Introvert | Njeri i mbyllur që mbushet me energji kur rri vetëm. | Është introvert, festat e lodhin.
 `) },
 ];

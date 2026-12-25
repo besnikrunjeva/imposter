@@ -70,8 +70,24 @@ function fit(root) {
 }
 addEventListener('resize', () => fit(app));
 
+// iPhones colour the strips above and below the game from these two.
+const themeTag = document.querySelector('meta[name=theme-color]');
+function edges(top, bottom = top) { themeTag.content = hex(top); document.documentElement.style.background = bottom; }
+const paint = document.createElement('canvas').getContext('2d');
+function hex(c) { paint.fillStyle = '#0b0b0b'; paint.fillStyle = c; paint.fillRect(0, 0, 1, 1); return '#' + [...paint.getImageData(0, 0, 1, 1).data].slice(0, 3).map(v => v.toString(16).padStart(2, '0')).join(''); }
+const BLACK = 'oklch(.13 0 0)';
+if (navigator.standalone === true) {
+  const size = () => {
+    const tall = innerHeight >= innerWidth;
+    document.documentElement.classList.toggle('ios-app', tall);
+    document.documentElement.style.setProperty('--screen', `${Math.max(screen.width, screen.height)}px`);
+  };
+  size(); addEventListener('resize', size);
+}
+
 let leaving = null;
-function show(el, { from } = {}) {
+function show(el, { from, top = BLACK, bottom = BLACK } = {}) {
+  edges(top, bottom);
   clearInterval(clockTimer);
   leaving?.remove();
   const old = leaving = app.lastElementChild;
@@ -261,7 +277,7 @@ function pass() {
   pad.addEventListener('contextmenu', e => e.preventDefault());
   pad.addEventListener('touchstart', e => e.preventDefault(), { passive: false }); // no iPhone long-press gesture
   hideSecret = shut;
-  show(el);
+  show(el, { top: c, bottom: c });
   say(p.name);
 }
 let hideSecret = () => {};
@@ -279,12 +295,12 @@ function talk() {
   const R = S.round, c = color(R.starter), min = S.settings.timer;
   const digits = h('span.wide'), state = h('span');
   const clock = min ? h('button.clock', { type: 'button', press: () => { toggleClock(R, Date.now()); save(); tick(); } }, digits, state) : null;
-  const el = h('section.screen', { c }, closer(),
+  const el = h('section.screen.talk', { c }, closer(),
     h('div.say', {}, h('div.who', {}), h('p', {}, 'starts'), clock),
     h('div.bar', { c }, main('Vote', () => go('accuse'))));
   const name = fitText(S.players[R.starter].name);
   name.classList.add('who'); el.querySelector('.who').replaceWith(name);
-  show(el);
+  show(el, { top: c, bottom: c });
   say(`${S.players[R.starter].name} starts`);
   if (!min) return;
   startClock(R, min, Date.now()); save();
@@ -295,6 +311,7 @@ function talk() {
     state.textContent = !left ? 'Time’s up' : paused ? 'Paused' : '';
     clock.setAttribute('aria-label', `${digits.textContent} ${state.textContent || 'Pause'}`);
     el.classList.toggle('over', !left);
+    if (!left) edges(BLACK);
     if (left !== last) {
       if (!left) { tone(440, 900, 'triangle', .25, 180); say('Time’s up'); } else if (left <= 10) tone(620, 60, 'sine', .12);
       last = left;
@@ -366,7 +383,7 @@ function result(dramatic) {
       h('div.word', {}, fitText(w.w, 54, 'h2'), w.m && h('p', {}, w.m), hide),
       grid),
     h('div.bar', {}, main('Next round', () => finish(play)), quiet('Players', () => finish(start))));
-  show(el, dramatic ? { from: 'inset(50% 0)' } : {});
+  show(el, { top: color(imp[0]), from: dramatic ? 'inset(50% 0)' : undefined });
   if (dramatic) tone(all ? 220 : 110, 600, 'triangle', .22, all ? 440 : 55);
   say(`${verdict} ${imp.map(i => S.players[i].name).join(', ')}. ${w.w}.`);
 }

@@ -10,6 +10,7 @@ let S = freshState();
 try {
   const saved = JSON.parse(localStorage.getItem(KEY));
   if (saved && Array.isArray(saved.players)) S = { ...S, ...saved, settings: { ...S.settings, ...saved.settings } };
+  S.packs = S.packs.filter(id => PACKS.some(p => p.id === id)); // packs that no longer exist
 } catch { /* unreadable save: start fresh */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: play without saving */ } };
 

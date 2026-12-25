@@ -33,13 +33,16 @@ export const wordInfo = w => {
   for (const p of PACKS) { const x = p.words.find(x => x.w === w); if (x) return { ...x, pack: p.name }; }
 };
 
-export const available = s => PACKS.filter(p => s.packs.includes(p.id))
-  .flatMap(p => p.words.map(x => x.w)).filter(w => !s.hidden.includes(w));
+export const available = s => {
+  const hidden = new Set(s.hidden);
+  return PACKS.filter(p => s.packs.includes(p.id)).flatMap(p => p.words.map(x => x.w)).filter(w => !hidden.has(w));
+};
 
 export function newRound(s) {
   const n = s.players.length, all = available(s);
   if (!all.length) return null;
-  let pool = all.filter(w => !s.used.includes(w));
+  const used = new Set(s.used);
+  let pool = all.filter(w => !used.has(w));
   if (!pool.length) {
     const last = s.used.at(-1);
     s.used = s.used.filter(w => !all.includes(w));
